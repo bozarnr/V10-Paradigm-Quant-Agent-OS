@@ -22,15 +22,20 @@ Strict Architectural Guarantees:
 """
 
 import ctypes
-from ctypes import wintypes
 from dataclasses import asdict, dataclass
 import gc
 import hashlib
 import json
 import math
 from pathlib import Path
+import sys
 import time
 from typing import Any, Dict, Iterator, List, Optional, Sequence, Tuple
+
+if sys.platform.startswith("win"):
+    from ctypes import wintypes
+else:
+    import resource
 
 import numpy as np
 
@@ -129,35 +134,54 @@ KBC1_ZONE_PQ_PATH = DATA_ROOT / "v8_knowledge_boundary_cartography" / "v8_kbc1_d
 # 2. Win32 Working Set RAM Guardian, SHA-256 Upstream Proof & SealedOOSVault
 # ==============================================================================
 
-class _PROCESS_MEMORY_COUNTERS(ctypes.Structure):
-    _fields_ = [
-        ("cb", wintypes.DWORD),
-        ("PageFaultCount", wintypes.DWORD),
-        ("PeakWorkingSetSize", ctypes.c_size_t),
-        ("WorkingSetSize", ctypes.c_size_t),
-        ("QuotaPeakPagedPoolUsage", ctypes.c_size_t),
-        ("QuotaPagedPoolUsage", ctypes.c_size_t),
-        ("QuotaPeakNonPagedPoolUsage", ctypes.c_size_t),
-        ("QuotaNonPagedPoolUsage", ctypes.c_size_t),
-        ("PagefileUsage", ctypes.c_size_t),
-        ("PeakPagefileUsage", ctypes.c_size_t),
-    ]
+if sys.platform.startswith("win"):
+    class _PROCESS_MEMORY_COUNTERS(ctypes.Structure):
+        _fields_ = [
+            ("cb", wintypes.DWORD),
+            ("PageFaultCount", wintypes.DWORD),
+            ("PeakWorkingSetSize", ctypes.c_size_t),
+            ("WorkingSetSize", ctypes.c_size_t),
+            ("QuotaPeakPagedPoolUsage", ctypes.c_size_t),
+            ("QuotaPagedPoolUsage", ctypes.c_size_t),
+            ("QuotaPeakNonPagedPoolUsage", ctypes.c_size_t),
+            ("QuotaNonPagedPoolUsage", ctypes.c_size_t),
+            ("PagefileUsage", ctypes.c_size_t),
+            ("PeakPagefileUsage", ctypes.c_size_t),
+        ]
 
 
 def get_win32_rss_gb() -> Tuple[float, float]:
-    k32 = ctypes.WinDLL("kernel32", use_last_error=True)
-    k32.GetCurrentProcess.restype = wintypes.HANDLE
-    fn = getattr(k32, "K32GetProcessMemoryInfo", None) or ctypes.WinDLL("psapi", use_last_error=True).GetProcessMemoryInfo
-    fn.argtypes = [wintypes.HANDLE, ctypes.POINTER(_PROCESS_MEMORY_COUNTERS), wintypes.DWORD]
-    fn.restype = wintypes.BOOL
-    pmc = _PROCESS_MEMORY_COUNTERS()
-    pmc.cb = ctypes.sizeof(_PROCESS_MEMORY_COUNTERS)
-    fn(k32.GetCurrentProcess(), ctypes.byref(pmc), pmc.cb)
-    return float(pmc.WorkingSetSize) / (1024.0 ** 3), float(pmc.PeakWorkingSetSize) / (1024.0 ** 3)
+    if sys.platform.startswith("win"):
+        k32 = ctypes.WinDLL("kernel32", use_last_error=True)
+        k32.GetCurrentProcess.restype = wintypes.HANDLE
+        fn = getattr(k32, "K32GetProcessMemoryInfo", None) or ctypes.WinDLL("psapi", use_last_error=True).GetProcessMemoryInfo
+        fn.argtypes = [wintypes.HANDLE, ctypes.POINTER(_PROCESS_MEMORY_COUNTERS), wintypes.DWORD]
+        fn.restype = wintypes.BOOL
+        pmc = _PROCESS_MEMORY_COUNTERS()
+        pmc.cb = ctypes.sizeof(_PROCESS_MEMORY_COUNTERS)
+        fn(k32.GetCurrentProcess(), ctypes.byref(pmc), pmc.cb)
+        return float(pmc.WorkingSetSize) / (1024.0 ** 3), float(pmc.PeakWorkingSetSize) / (1024.0 ** 3)
+
+    ru = resource.getrusage(resource.RUSAGE_SELF)
+    # macOS reports ru_maxrss in bytes; Linux reports KiB
+    divisor = (1024.0 ** 3) if sys.platform == "darwin" else (1024.0 ** 2)
+    peak_gb = float(ru.ru_maxrss) / divisor
+    cur_gb = peak_gb
+    status_path = Path("/proc/self/status")
+    if status_path.is_file():
+        for line in status_path.read_text(encoding="utf-8", errors="ignore").splitlines():
+            if line.startswith("VmRSS:"):
+                parts = line.split()
+                if len(parts) >= 2 and parts[1].isdigit():
+                    cur_gb = float(parts[1]) / (1024.0 ** 2)
+                break
+    return cur_gb, peak_gb
 
 
 def trim_win32_working_set() -> None:
     gc.collect()
+    if not sys.platform.startswith("win"):
+        return
     try:
         k32 = ctypes.WinDLL("kernel32", use_last_error=True)
         k32.GetCurrentProcess.restype = wintypes.HANDLE
