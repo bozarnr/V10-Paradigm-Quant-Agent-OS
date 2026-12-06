@@ -1,0 +1,660 @@
+{
+  "routing_telemetry": {
+    "total_skills_registered": 72,
+    "paradigm_packs_count": 12,
+    "hydrated_skills_count": 12,
+    "eager_all_skills_est_tokens": 49320,
+    "lazy_routed_est_tokens": 4356,
+    "context_token_savings_pct": 91.17
+  },
+  "catalog_l1": [
+    {
+      "skill_id": "p01_holographiclob.schema_and_pit_contract",
+      "paradigm_pack": "P01_HolographicLOB",
+      "l1_signature": "[P01_HolographicLOB #1] schema_and_pit_contract: SSE immediate-order reconstruction, 3 detail arrays, endogenous clocks, TopN & algo ",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p01_holographic_lob_and_sonar.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p01_holographiclob.causal_invariance_prover",
+      "paradigm_pack": "P01_HolographicLOB",
+      "l1_signature": "[P01_HolographicLOB #2] causal_invariance_prover: SSE immediate-order reconstruction, 3 detail arrays, endogenous clocks, TopN & algo ",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p01_holographic_lob_and_sonar.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p01_holographiclob.cpp17_avx2_kernel_bind",
+      "paradigm_pack": "P01_HolographicLOB",
+      "l1_signature": "[P01_HolographicLOB #3] cpp17_avx2_kernel_bind: SSE immediate-order reconstruction, 3 detail arrays, endogenous clocks, TopN & algo ",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p01_holographic_lob_and_sonar.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p01_holographiclob.train_calibration_protocol",
+      "paradigm_pack": "P01_HolographicLOB",
+      "l1_signature": "[P01_HolographicLOB #4] train_calibration_protocol: SSE immediate-order reconstruction, 3 detail arrays, endogenous clocks, TopN & algo ",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p01_holographic_lob_and_sonar.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p01_holographiclob.adversarial_edge_guard",
+      "paradigm_pack": "P01_HolographicLOB",
+      "l1_signature": "[P01_HolographicLOB #5] adversarial_edge_guard: SSE immediate-order reconstruction, 3 detail arrays, endogenous clocks, TopN & algo ",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p01_holographic_lob_and_sonar.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p01_holographiclob.telemetry_and_slo_audit",
+      "paradigm_pack": "P01_HolographicLOB",
+      "l1_signature": "[P01_HolographicLOB #6] telemetry_and_slo_audit: SSE immediate-order reconstruction, 3 detail arrays, endogenous clocks, TopN & algo ",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p01_holographic_lob_and_sonar.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p02_eventcep_fsm.schema_and_pit_contract",
+      "paradigm_pack": "P02_EventCEP_FSM",
+      "l1_signature": "[P02_EventCEP_FSM #1] schema_and_pit_contract: Sub-50us dynamic sub-monitor spawn, post-shock window listener, directed coevent con",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p02_event_triggered_cep_fsm.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p02_eventcep_fsm.causal_invariance_prover",
+      "paradigm_pack": "P02_EventCEP_FSM",
+      "l1_signature": "[P02_EventCEP_FSM #2] causal_invariance_prover: Sub-50us dynamic sub-monitor spawn, post-shock window listener, directed coevent con",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p02_event_triggered_cep_fsm.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p02_eventcep_fsm.cpp17_avx2_kernel_bind",
+      "paradigm_pack": "P02_EventCEP_FSM",
+      "l1_signature": "[P02_EventCEP_FSM #3] cpp17_avx2_kernel_bind: Sub-50us dynamic sub-monitor spawn, post-shock window listener, directed coevent con",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p02_event_triggered_cep_fsm.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p02_eventcep_fsm.train_calibration_protocol",
+      "paradigm_pack": "P02_EventCEP_FSM",
+      "l1_signature": "[P02_EventCEP_FSM #4] train_calibration_protocol: Sub-50us dynamic sub-monitor spawn, post-shock window listener, directed coevent con",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p02_event_triggered_cep_fsm.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p02_eventcep_fsm.adversarial_edge_guard",
+      "paradigm_pack": "P02_EventCEP_FSM",
+      "l1_signature": "[P02_EventCEP_FSM #5] adversarial_edge_guard: Sub-50us dynamic sub-monitor spawn, post-shock window listener, directed coevent con",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p02_event_triggered_cep_fsm.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p02_eventcep_fsm.telemetry_and_slo_audit",
+      "paradigm_pack": "P02_EventCEP_FSM",
+      "l1_signature": "[P02_EventCEP_FSM #6] telemetry_and_slo_audit: Sub-50us dynamic sub-monitor spawn, post-shock window listener, directed coevent con",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p02_event_triggered_cep_fsm.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p03_causalautomata.schema_and_pit_contract",
+      "paradigm_pack": "P03_CausalAutomata",
+      "l1_signature": "[P03_CausalAutomata #1] schema_and_pit_contract: Bounded-loop/causal/damping static prover + C++17 AVX2 Hawkes/BOCPD/Kalman/Queue aut",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p03_causal_microstructure_automata.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p03_causalautomata.causal_invariance_prover",
+      "paradigm_pack": "P03_CausalAutomata",
+      "l1_signature": "[P03_CausalAutomata #2] causal_invariance_prover: Bounded-loop/causal/damping static prover + C++17 AVX2 Hawkes/BOCPD/Kalman/Queue aut",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p03_causal_microstructure_automata.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p03_causalautomata.cpp17_avx2_kernel_bind",
+      "paradigm_pack": "P03_CausalAutomata",
+      "l1_signature": "[P03_CausalAutomata #3] cpp17_avx2_kernel_bind: Bounded-loop/causal/damping static prover + C++17 AVX2 Hawkes/BOCPD/Kalman/Queue aut",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p03_causal_microstructure_automata.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p03_causalautomata.train_calibration_protocol",
+      "paradigm_pack": "P03_CausalAutomata",
+      "l1_signature": "[P03_CausalAutomata #4] train_calibration_protocol: Bounded-loop/causal/damping static prover + C++17 AVX2 Hawkes/BOCPD/Kalman/Queue aut",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p03_causal_microstructure_automata.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p03_causalautomata.adversarial_edge_guard",
+      "paradigm_pack": "P03_CausalAutomata",
+      "l1_signature": "[P03_CausalAutomata #5] adversarial_edge_guard: Bounded-loop/causal/damping static prover + C++17 AVX2 Hawkes/BOCPD/Kalman/Queue aut",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p03_causal_microstructure_automata.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p03_causalautomata.telemetry_and_slo_audit",
+      "paradigm_pack": "P03_CausalAutomata",
+      "l1_signature": "[P03_CausalAutomata #6] telemetry_and_slo_audit: Bounded-loop/causal/damping static prover + C++17 AVX2 Hawkes/BOCPD/Kalman/Queue aut",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p03_causal_microstructure_automata.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p04_neurosymbolicdistill.schema_and_pit_contract",
+      "paradigm_pack": "P04_NeuroSymbolicDistill",
+      "l1_signature": "[P04_NeuroSymbolicDistill #1] schema_and_pit_contract: Train_2025 oracle ceiling gate (<1.5 noise prune) & denoised foundation teacher dist",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p04_neurosymbolic_ceiling_and_distill.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p04_neurosymbolicdistill.causal_invariance_prover",
+      "paradigm_pack": "P04_NeuroSymbolicDistill",
+      "l1_signature": "[P04_NeuroSymbolicDistill #2] causal_invariance_prover: Train_2025 oracle ceiling gate (<1.5 noise prune) & denoised foundation teacher dist",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p04_neurosymbolic_ceiling_and_distill.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p04_neurosymbolicdistill.cpp17_avx2_kernel_bind",
+      "paradigm_pack": "P04_NeuroSymbolicDistill",
+      "l1_signature": "[P04_NeuroSymbolicDistill #3] cpp17_avx2_kernel_bind: Train_2025 oracle ceiling gate (<1.5 noise prune) & denoised foundation teacher dist",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p04_neurosymbolic_ceiling_and_distill.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p04_neurosymbolicdistill.train_calibration_protocol",
+      "paradigm_pack": "P04_NeuroSymbolicDistill",
+      "l1_signature": "[P04_NeuroSymbolicDistill #4] train_calibration_protocol: Train_2025 oracle ceiling gate (<1.5 noise prune) & denoised foundation teacher dist",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p04_neurosymbolic_ceiling_and_distill.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p04_neurosymbolicdistill.adversarial_edge_guard",
+      "paradigm_pack": "P04_NeuroSymbolicDistill",
+      "l1_signature": "[P04_NeuroSymbolicDistill #5] adversarial_edge_guard: Train_2025 oracle ceiling gate (<1.5 noise prune) & denoised foundation teacher dist",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p04_neurosymbolic_ceiling_and_distill.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p04_neurosymbolicdistill.telemetry_and_slo_audit",
+      "paradigm_pack": "P04_NeuroSymbolicDistill",
+      "l1_signature": "[P04_NeuroSymbolicDistill #6] telemetry_and_slo_audit: Train_2025 oracle ceiling gate (<1.5 noise prune) & denoised foundation teacher dist",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p04_neurosymbolic_ceiling_and_distill.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p05_portfolioinloop.schema_and_pit_contract",
+      "paradigm_pack": "P05_PortfolioInLoop",
+      "l1_signature": "[P05_PortfolioInLoop #1] schema_and_pit_contract: Matrix-free Nystrom PCG, <=0.30ms 5B CNE6 IRLS-KKT, Frechet dual tangent & 4-track G",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p05_pitl_frechet_dual_and_gaptickets.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p05_portfolioinloop.causal_invariance_prover",
+      "paradigm_pack": "P05_PortfolioInLoop",
+      "l1_signature": "[P05_PortfolioInLoop #2] causal_invariance_prover: Matrix-free Nystrom PCG, <=0.30ms 5B CNE6 IRLS-KKT, Frechet dual tangent & 4-track G",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p05_pitl_frechet_dual_and_gaptickets.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p05_portfolioinloop.cpp17_avx2_kernel_bind",
+      "paradigm_pack": "P05_PortfolioInLoop",
+      "l1_signature": "[P05_PortfolioInLoop #3] cpp17_avx2_kernel_bind: Matrix-free Nystrom PCG, <=0.30ms 5B CNE6 IRLS-KKT, Frechet dual tangent & 4-track G",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p05_pitl_frechet_dual_and_gaptickets.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p05_portfolioinloop.train_calibration_protocol",
+      "paradigm_pack": "P05_PortfolioInLoop",
+      "l1_signature": "[P05_PortfolioInLoop #4] train_calibration_protocol: Matrix-free Nystrom PCG, <=0.30ms 5B CNE6 IRLS-KKT, Frechet dual tangent & 4-track G",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p05_pitl_frechet_dual_and_gaptickets.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p05_portfolioinloop.adversarial_edge_guard",
+      "paradigm_pack": "P05_PortfolioInLoop",
+      "l1_signature": "[P05_PortfolioInLoop #5] adversarial_edge_guard: Matrix-free Nystrom PCG, <=0.30ms 5B CNE6 IRLS-KKT, Frechet dual tangent & 4-track G",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p05_pitl_frechet_dual_and_gaptickets.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p05_portfolioinloop.telemetry_and_slo_audit",
+      "paradigm_pack": "P05_PortfolioInLoop",
+      "l1_signature": "[P05_PortfolioInLoop #6] telemetry_and_slo_audit: Matrix-free Nystrom PCG, <=0.30ms 5B CNE6 IRLS-KKT, Frechet dual tangent & 4-track G",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p05_pitl_frechet_dual_and_gaptickets.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p06_coevoltritree.schema_and_pit_contract",
+      "paradigm_pack": "P06_CoEvolTriTree",
+      "l1_signature": "[P06_CoEvolTriTree #1] schema_and_pit_contract: Co-evolving <T_alpha, T_Sigma, T_kappa> tri-tree proving Institutional Stratificatio",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p06_coevolutionary_tritree_engine.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p06_coevoltritree.causal_invariance_prover",
+      "paradigm_pack": "P06_CoEvolTriTree",
+      "l1_signature": "[P06_CoEvolTriTree #2] causal_invariance_prover: Co-evolving <T_alpha, T_Sigma, T_kappa> tri-tree proving Institutional Stratificatio",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p06_coevolutionary_tritree_engine.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p06_coevoltritree.cpp17_avx2_kernel_bind",
+      "paradigm_pack": "P06_CoEvolTriTree",
+      "l1_signature": "[P06_CoEvolTriTree #3] cpp17_avx2_kernel_bind: Co-evolving <T_alpha, T_Sigma, T_kappa> tri-tree proving Institutional Stratificatio",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p06_coevolutionary_tritree_engine.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p06_coevoltritree.train_calibration_protocol",
+      "paradigm_pack": "P06_CoEvolTriTree",
+      "l1_signature": "[P06_CoEvolTriTree #4] train_calibration_protocol: Co-evolving <T_alpha, T_Sigma, T_kappa> tri-tree proving Institutional Stratificatio",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p06_coevolutionary_tritree_engine.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p06_coevoltritree.adversarial_edge_guard",
+      "paradigm_pack": "P06_CoEvolTriTree",
+      "l1_signature": "[P06_CoEvolTriTree #5] adversarial_edge_guard: Co-evolving <T_alpha, T_Sigma, T_kappa> tri-tree proving Institutional Stratificatio",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p06_coevolutionary_tritree_engine.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p06_coevoltritree.telemetry_and_slo_audit",
+      "paradigm_pack": "P06_CoEvolTriTree",
+      "l1_signature": "[P06_CoEvolTriTree #6] telemetry_and_slo_audit: Co-evolving <T_alpha, T_Sigma, T_kappa> tri-tree proving Institutional Stratificatio",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p06_coevolutionary_tritree_engine.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p07_mutableexchangecfr.schema_and_pit_contract",
+      "paradigm_pack": "P07_MutableExchangeCFR",
+      "l1_signature": "[P07_MutableExchangeCFR #1] schema_and_pit_contract: Mutable shared-LOB 4-agent crowding arena (M_crit) & CFR+ stealth execution (>=25% I",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p07_multi_agent_exchange_and_cfr_stealth.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p07_mutableexchangecfr.causal_invariance_prover",
+      "paradigm_pack": "P07_MutableExchangeCFR",
+      "l1_signature": "[P07_MutableExchangeCFR #2] causal_invariance_prover: Mutable shared-LOB 4-agent crowding arena (M_crit) & CFR+ stealth execution (>=25% I",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p07_multi_agent_exchange_and_cfr_stealth.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p07_mutableexchangecfr.cpp17_avx2_kernel_bind",
+      "paradigm_pack": "P07_MutableExchangeCFR",
+      "l1_signature": "[P07_MutableExchangeCFR #3] cpp17_avx2_kernel_bind: Mutable shared-LOB 4-agent crowding arena (M_crit) & CFR+ stealth execution (>=25% I",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p07_multi_agent_exchange_and_cfr_stealth.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p07_mutableexchangecfr.train_calibration_protocol",
+      "paradigm_pack": "P07_MutableExchangeCFR",
+      "l1_signature": "[P07_MutableExchangeCFR #4] train_calibration_protocol: Mutable shared-LOB 4-agent crowding arena (M_crit) & CFR+ stealth execution (>=25% I",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p07_multi_agent_exchange_and_cfr_stealth.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p07_mutableexchangecfr.adversarial_edge_guard",
+      "paradigm_pack": "P07_MutableExchangeCFR",
+      "l1_signature": "[P07_MutableExchangeCFR #5] adversarial_edge_guard: Mutable shared-LOB 4-agent crowding arena (M_crit) & CFR+ stealth execution (>=25% I",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p07_multi_agent_exchange_and_cfr_stealth.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p07_mutableexchangecfr.telemetry_and_slo_audit",
+      "paradigm_pack": "P07_MutableExchangeCFR",
+      "l1_signature": "[P07_MutableExchangeCFR #6] telemetry_and_slo_audit: Mutable shared-LOB 4-agent crowding arena (M_crit) & CFR+ stealth execution (>=25% I",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p07_multi_agent_exchange_and_cfr_stealth.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p08_epistemicgate5stage.schema_and_pit_contract",
+      "paradigm_pack": "P08_EpistemicGate5Stage",
+      "l1_signature": "[P08_EpistemicGate5Stage #1] schema_and_pit_contract: <11ms 5-stage scale/PCQ/dual-prime/591-immunity/ONS-ADDIS gate + Jacobian reframer",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p08_five_stage_gate_and_reframer.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p08_epistemicgate5stage.causal_invariance_prover",
+      "paradigm_pack": "P08_EpistemicGate5Stage",
+      "l1_signature": "[P08_EpistemicGate5Stage #2] causal_invariance_prover: <11ms 5-stage scale/PCQ/dual-prime/591-immunity/ONS-ADDIS gate + Jacobian reframer",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p08_five_stage_gate_and_reframer.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p08_epistemicgate5stage.cpp17_avx2_kernel_bind",
+      "paradigm_pack": "P08_EpistemicGate5Stage",
+      "l1_signature": "[P08_EpistemicGate5Stage #3] cpp17_avx2_kernel_bind: <11ms 5-stage scale/PCQ/dual-prime/591-immunity/ONS-ADDIS gate + Jacobian reframer",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p08_five_stage_gate_and_reframer.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p08_epistemicgate5stage.train_calibration_protocol",
+      "paradigm_pack": "P08_EpistemicGate5Stage",
+      "l1_signature": "[P08_EpistemicGate5Stage #4] train_calibration_protocol: <11ms 5-stage scale/PCQ/dual-prime/591-immunity/ONS-ADDIS gate + Jacobian reframer",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p08_five_stage_gate_and_reframer.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p08_epistemicgate5stage.adversarial_edge_guard",
+      "paradigm_pack": "P08_EpistemicGate5Stage",
+      "l1_signature": "[P08_EpistemicGate5Stage #5] adversarial_edge_guard: <11ms 5-stage scale/PCQ/dual-prime/591-immunity/ONS-ADDIS gate + Jacobian reframer",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p08_five_stage_gate_and_reframer.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p08_epistemicgate5stage.telemetry_and_slo_audit",
+      "paradigm_pack": "P08_EpistemicGate5Stage",
+      "l1_signature": "[P08_EpistemicGate5Stage #6] telemetry_and_slo_audit: <11ms 5-stage scale/PCQ/dual-prime/591-immunity/ONS-ADDIS gate + Jacobian reframer",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p08_five_stage_gate_and_reframer.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p09_dualownershipstream.schema_and_pit_contract",
+      "paradigm_pack": "P09_DualOwnershipStream",
+      "l1_signature": "[P09_DualOwnershipStream #1] schema_and_pit_contract: Single-pass Stock x Industry LOO reactive stream (>=8x speedup, <1e-10 batch-replay ",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p09_p10_dual_stream_sparse_atlas_hypergraph.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p09_dualownershipstream.causal_invariance_prover",
+      "paradigm_pack": "P09_DualOwnershipStream",
+      "l1_signature": "[P09_DualOwnershipStream #2] causal_invariance_prover: Single-pass Stock x Industry LOO reactive stream (>=8x speedup, <1e-10 batch-replay ",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p09_p10_dual_stream_sparse_atlas_hypergraph.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p09_dualownershipstream.cpp17_avx2_kernel_bind",
+      "paradigm_pack": "P09_DualOwnershipStream",
+      "l1_signature": "[P09_DualOwnershipStream #3] cpp17_avx2_kernel_bind: Single-pass Stock x Industry LOO reactive stream (>=8x speedup, <1e-10 batch-replay ",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p09_p10_dual_stream_sparse_atlas_hypergraph.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p09_dualownershipstream.train_calibration_protocol",
+      "paradigm_pack": "P09_DualOwnershipStream",
+      "l1_signature": "[P09_DualOwnershipStream #4] train_calibration_protocol: Single-pass Stock x Industry LOO reactive stream (>=8x speedup, <1e-10 batch-replay ",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p09_p10_dual_stream_sparse_atlas_hypergraph.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p09_dualownershipstream.adversarial_edge_guard",
+      "paradigm_pack": "P09_DualOwnershipStream",
+      "l1_signature": "[P09_DualOwnershipStream #5] adversarial_edge_guard: Single-pass Stock x Industry LOO reactive stream (>=8x speedup, <1e-10 batch-replay ",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p09_p10_dual_stream_sparse_atlas_hypergraph.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p09_dualownershipstream.telemetry_and_slo_audit",
+      "paradigm_pack": "P09_DualOwnershipStream",
+      "l1_signature": "[P09_DualOwnershipStream #6] telemetry_and_slo_audit: Single-pass Stock x Industry LOO reactive stream (>=8x speedup, <1e-10 batch-replay ",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p09_p10_dual_stream_sparse_atlas_hypergraph.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p10_sparseatlashypergraph.schema_and_pit_contract",
+      "paradigm_pack": "P10_SparseAtlasHypergraph",
+      "l1_signature": "[P10_SparseAtlasHypergraph #1] schema_and_pit_contract: 48d 5-chart sparse router (~70% skip) & <200us supply-chain hypergraph spillover cas",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p09_p10_dual_stream_sparse_atlas_hypergraph.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p10_sparseatlashypergraph.causal_invariance_prover",
+      "paradigm_pack": "P10_SparseAtlasHypergraph",
+      "l1_signature": "[P10_SparseAtlasHypergraph #2] causal_invariance_prover: 48d 5-chart sparse router (~70% skip) & <200us supply-chain hypergraph spillover cas",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p09_p10_dual_stream_sparse_atlas_hypergraph.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p10_sparseatlashypergraph.cpp17_avx2_kernel_bind",
+      "paradigm_pack": "P10_SparseAtlasHypergraph",
+      "l1_signature": "[P10_SparseAtlasHypergraph #3] cpp17_avx2_kernel_bind: 48d 5-chart sparse router (~70% skip) & <200us supply-chain hypergraph spillover cas",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p09_p10_dual_stream_sparse_atlas_hypergraph.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p10_sparseatlashypergraph.train_calibration_protocol",
+      "paradigm_pack": "P10_SparseAtlasHypergraph",
+      "l1_signature": "[P10_SparseAtlasHypergraph #4] train_calibration_protocol: 48d 5-chart sparse router (~70% skip) & <200us supply-chain hypergraph spillover cas",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p09_p10_dual_stream_sparse_atlas_hypergraph.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p10_sparseatlashypergraph.adversarial_edge_guard",
+      "paradigm_pack": "P10_SparseAtlasHypergraph",
+      "l1_signature": "[P10_SparseAtlasHypergraph #5] adversarial_edge_guard: 48d 5-chart sparse router (~70% skip) & <200us supply-chain hypergraph spillover cas",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p09_p10_dual_stream_sparse_atlas_hypergraph.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p10_sparseatlashypergraph.telemetry_and_slo_audit",
+      "paradigm_pack": "P10_SparseAtlasHypergraph",
+      "l1_signature": "[P10_SparseAtlasHypergraph #6] telemetry_and_slo_audit: 48d 5-chart sparse router (~70% skip) & <200us supply-chain hypergraph spillover cas",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p09_p10_dual_stream_sparse_atlas_hypergraph.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p11_intradaymppc.schema_and_pit_contract",
+      "paradigm_pack": "P11_IntradayMPPC",
+      "l1_signature": "[P11_IntradayMPPC #1] schema_and_pit_contract: <10ms 48d historical twin vector retrieval + 31-industry 0.0000bps peer budget re-ro",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p11_p12_intraday_mppc_socp_and_flywheel.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p11_intradaymppc.causal_invariance_prover",
+      "paradigm_pack": "P11_IntradayMPPC",
+      "l1_signature": "[P11_IntradayMPPC #2] causal_invariance_prover: <10ms 48d historical twin vector retrieval + 31-industry 0.0000bps peer budget re-ro",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p11_p12_intraday_mppc_socp_and_flywheel.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p11_intradaymppc.cpp17_avx2_kernel_bind",
+      "paradigm_pack": "P11_IntradayMPPC",
+      "l1_signature": "[P11_IntradayMPPC #3] cpp17_avx2_kernel_bind: <10ms 48d historical twin vector retrieval + 31-industry 0.0000bps peer budget re-ro",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p11_p12_intraday_mppc_socp_and_flywheel.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p11_intradaymppc.train_calibration_protocol",
+      "paradigm_pack": "P11_IntradayMPPC",
+      "l1_signature": "[P11_IntradayMPPC #4] train_calibration_protocol: <10ms 48d historical twin vector retrieval + 31-industry 0.0000bps peer budget re-ro",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p11_p12_intraday_mppc_socp_and_flywheel.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p11_intradaymppc.adversarial_edge_guard",
+      "paradigm_pack": "P11_IntradayMPPC",
+      "l1_signature": "[P11_IntradayMPPC #5] adversarial_edge_guard: <10ms 48d historical twin vector retrieval + 31-industry 0.0000bps peer budget re-ro",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p11_p12_intraday_mppc_socp_and_flywheel.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p11_intradaymppc.telemetry_and_slo_audit",
+      "paradigm_pack": "P11_IntradayMPPC",
+      "l1_signature": "[P11_IntradayMPPC #6] telemetry_and_slo_audit: <10ms 48d historical twin vector retrieval + 31-industry 0.0000bps peer budget re-ro",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p11_p12_intraday_mppc_socp_and_flywheel.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p12_exactsocpflywheel.schema_and_pit_contract",
+      "paradigm_pack": "P12_ExactSOCPFlywheel",
+      "l1_signature": "[P12_ExactSOCPFlywheel #1] schema_and_pit_contract: Exact rotated-SOCP 3/2 impact + ellipsoidal robust cone + Farkas certificate + 4-rol",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p11_p12_intraday_mppc_socp_and_flywheel.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p12_exactsocpflywheel.causal_invariance_prover",
+      "paradigm_pack": "P12_ExactSOCPFlywheel",
+      "l1_signature": "[P12_ExactSOCPFlywheel #2] causal_invariance_prover: Exact rotated-SOCP 3/2 impact + ellipsoidal robust cone + Farkas certificate + 4-rol",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p11_p12_intraday_mppc_socp_and_flywheel.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p12_exactsocpflywheel.cpp17_avx2_kernel_bind",
+      "paradigm_pack": "P12_ExactSOCPFlywheel",
+      "l1_signature": "[P12_ExactSOCPFlywheel #3] cpp17_avx2_kernel_bind: Exact rotated-SOCP 3/2 impact + ellipsoidal robust cone + Farkas certificate + 4-rol",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p11_p12_intraday_mppc_socp_and_flywheel.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p12_exactsocpflywheel.train_calibration_protocol",
+      "paradigm_pack": "P12_ExactSOCPFlywheel",
+      "l1_signature": "[P12_ExactSOCPFlywheel #4] train_calibration_protocol: Exact rotated-SOCP 3/2 impact + ellipsoidal robust cone + Farkas certificate + 4-rol",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p11_p12_intraday_mppc_socp_and_flywheel.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p12_exactsocpflywheel.adversarial_edge_guard",
+      "paradigm_pack": "P12_ExactSOCPFlywheel",
+      "l1_signature": "[P12_ExactSOCPFlywheel #5] adversarial_edge_guard: Exact rotated-SOCP 3/2 impact + ellipsoidal robust cone + Farkas certificate + 4-rol",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p11_p12_intraday_mppc_socp_and_flywheel.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    },
+    {
+      "skill_id": "p12_exactsocpflywheel.telemetry_and_slo_audit",
+      "paradigm_pack": "P12_ExactSOCPFlywheel",
+      "l1_signature": "[P12_ExactSOCPFlywheel #6] telemetry_and_slo_audit: Exact rotated-SOCP 3/2 impact + ellipsoidal robust cone + Farkas certificate + 4-rol",
+      "l2_guardrails": "Enforce CUDA_VISIBLE_DEVICES='-1', Peak RAM <= 2.40 GB, strict t-1 PIT lag, exclude-self LOO industry aggregation, and zero access to SealedOOSVault [237..394].",
+      "l3_template_ref": "src/p11_p12_intraday_mppc_socp_and_flywheel.py",
+      "eager_tokens": 685,
+      "l1_tokens": 28
+    }
+  ]
+}

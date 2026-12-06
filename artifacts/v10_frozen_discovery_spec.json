@@ -1,0 +1,717 @@
+{
+  "frozen_v10_spec_sha256": "a52299928e6c37b492f95c0b31dfdc575ba1e62a79f88cfbdce55a93d59f55e6",
+  "schema": "FrozenV10ParadigmDiscoverySpec.v10_3",
+  "frozen_before_oos_unlock": true,
+  "universe_T": 395,
+  "universe_N": 5184,
+  "star688_count": 597,
+  "prior_48_controls_count": 48,
+  "multi_round_total_rounds": 7,
+  "multi_round_final_control_count": 60,
+  "purged_dev_folds": {
+    "fold_0": {
+      "pretrain": [
+        0,
+        70
+      ],
+      "embargo": [
+        70,
+        75
+      ],
+      "eval": [
+        75,
+        125
+      ]
+    },
+    "fold_a": {
+      "pretrain": [
+        0,
+        125
+      ],
+      "embargo": [
+        125,
+        130
+      ],
+      "eval": [
+        130,
+        180
+      ]
+    },
+    "fold_b_val": {
+      "pretrain": [
+        0,
+        185
+      ],
+      "embargo": [
+        185,
+        190
+      ],
+      "eval": [
+        190,
+        237
+      ]
+    }
+  },
+  "admitted_v10_factors": [
+    {
+      "factor_id": "P02_CEP_FSM_03_SmartTopNIcebergAbsorb",
+      "paradigm": "P-02",
+      "hypothesis_class": "CLASS_A_P02_EVENT_CEP_FSM",
+      "round_index": 1,
+      "wave_id": 1,
+      "mandate_focus": "AllShare_5184",
+      "train_sign": 1,
+      "weight_in_v10_composite": 0.0016
+    },
+    {
+      "factor_id": "P03_F2_QueueDepl_CloseAuc_Micro16",
+      "paradigm": "P-03",
+      "hypothesis_class": "CLASS_B_P03_CPP17_CAUSAL_AUTOMATA",
+      "round_index": 1,
+      "wave_id": 1,
+      "mandate_focus": "AllShare_5184",
+      "train_sign": 1,
+      "weight_in_v10_composite": 0.1778
+    },
+    {
+      "factor_id": "P04_WB07_Distill_Kalman_Hawkes_DualState",
+      "paradigm": "P-04",
+      "hypothesis_class": "CLASS_C_P04_P10_DISTILLED_AND_HYPERGRAPH",
+      "round_index": 1,
+      "wave_id": 1,
+      "mandate_focus": "AllShare_5184",
+      "train_sign": 1,
+      "weight_in_v10_composite": 0.3298
+    },
+    {
+      "factor_id": "P04_WB08_Distill_Full_SparseTop5_Skeleton",
+      "paradigm": "P-04",
+      "hypothesis_class": "CLASS_C_P04_P10_DISTILLED_AND_HYPERGRAPH",
+      "round_index": 1,
+      "wave_id": 1,
+      "mandate_focus": "AllShare_5184",
+      "train_sign": 1,
+      "weight_in_v10_composite": 0.3676
+    },
+    {
+      "factor_id": "V10_P09_DualStream_HFSpr_Micro15_LOO",
+      "paradigm": "P-09",
+      "hypothesis_class": "CLASS_C_P04_P10_DISTILLED_AND_HYPERGRAPH",
+      "round_index": 1,
+      "wave_id": 1,
+      "mandate_focus": "AllShare_5184",
+      "train_sign": 1,
+      "weight_in_v10_composite": 0.0124
+    },
+    {
+      "factor_id": "V10_P10_Atlas_Sparse_IMR_Survival",
+      "paradigm": "P-10",
+      "hypothesis_class": "CLASS_C_P04_P10_DISTILLED_AND_HYPERGRAPH",
+      "round_index": 1,
+      "wave_id": 1,
+      "mandate_focus": "AllShare_5184",
+      "train_sign": 1,
+      "weight_in_v10_composite": 0.1034
+    },
+    {
+      "factor_id": "V10_P06_CSI500_W1_TriAlpha_07",
+      "paradigm": "P-06",
+      "hypothesis_class": "CLASS_D_P06_COEVOL_TRITREE",
+      "round_index": 2,
+      "wave_id": 1,
+      "mandate_focus": "CSI500_Proxy",
+      "train_sign": 1,
+      "weight_in_v10_composite": 0.0027
+    },
+    {
+      "factor_id": "V10_P06_CSI500_W1_TriAlpha_10",
+      "paradigm": "P-06",
+      "hypothesis_class": "CLASS_D_P06_COEVOL_TRITREE",
+      "round_index": 2,
+      "wave_id": 1,
+      "mandate_focus": "CSI500_Proxy",
+      "train_sign": 1,
+      "weight_in_v10_composite": 0.0021
+    },
+    {
+      "factor_id": "P02_CEP_FSM_21_CSI1000_MicroQueueSkewMomentum",
+      "paradigm": "P-02",
+      "hypothesis_class": "CLASS_A_P02_EVENT_CEP_FSM",
+      "round_index": 4,
+      "wave_id": 1,
+      "mandate_focus": "CSI1000_Proxy",
+      "train_sign": -1,
+      "weight_in_v10_composite": 0.0
+    },
+    {
+      "factor_id": "V10_P06_CSI1000_W1_TriAlpha_10",
+      "paradigm": "P-06",
+      "hypothesis_class": "CLASS_D_P06_COEVOL_TRITREE",
+      "round_index": 4,
+      "wave_id": 1,
+      "mandate_focus": "CSI1000_Proxy",
+      "train_sign": 1,
+      "weight_in_v10_composite": 0.0003
+    },
+    {
+      "factor_id": "P02_CEP_FSM_34_CSI1000_SmartCorrQueuePersist5d",
+      "paradigm": "P-02",
+      "hypothesis_class": "CLASS_A_P02_EVENT_CEP_FSM",
+      "round_index": 5,
+      "wave_id": 2,
+      "mandate_focus": "CSI1000_Proxy",
+      "train_sign": 1,
+      "weight_in_v10_composite": 0.0006
+    },
+    {
+      "factor_id": "V10_P06_CSI1000_W2_TriAlpha_01",
+      "paradigm": "P-06",
+      "hypothesis_class": "CLASS_D_P06_COEVOL_TRITREE",
+      "round_index": 5,
+      "wave_id": 2,
+      "mandate_focus": "CSI1000_Proxy",
+      "train_sign": 1,
+      "weight_in_v10_composite": 0.0018
+    }
+  ],
+  "w_v10_daily_kkt_calibrated_on_val_2025": 0.07,
+  "daily_tritree_sigma_scale_calibrated_on_val_2025": 0.0,
+  "mandate_w_v10_table": {
+    "CSI300_Proxy": {
+      "small_le_200m": 0.0,
+      "large_ge_500m": 0.0,
+      "gamma_sigma_small": 0.75,
+      "gamma_sigma_large": 0.85,
+      "use_kappa_small": false,
+      "use_kappa_large": true,
+      "use_kappa_exec_calibrated": true,
+      "per_aum_preexec_params": {
+        "50M_RMB": [
+          0.0,
+          0.75,
+          0.0,
+          0.0
+        ],
+        "200M_RMB": [
+          0.0,
+          0.75,
+          0.0,
+          0.0
+        ],
+        "500M_RMB": [
+          0.0,
+          0.85,
+          0.75,
+          -0.429
+        ],
+        "1B_RMB": [
+          0.0,
+          0.85,
+          0.75,
+          -0.4654
+        ],
+        "2B_RMB": [
+          0.0,
+          0.85,
+          0.75,
+          -0.5018
+        ],
+        "5B_RMB": [
+          0.0,
+          0.85,
+          0.75,
+          -0.55
+        ]
+      },
+      "per_aum_exec_params": {
+        "50M_RMB": [
+          0.85,
+          3.5
+        ],
+        "200M_RMB": [
+          0.45,
+          2.0
+        ],
+        "500M_RMB": [
+          0.75,
+          4.5
+        ],
+        "1B_RMB": [
+          0.75,
+          4.5
+        ],
+        "2B_RMB": [
+          0.75,
+          4.5
+        ],
+        "5B_RMB": [
+          0.75,
+          4.5
+        ]
+      },
+      "val_2025_small_mean_ir_gain": 0.0,
+      "val_2025_large_mean_ir_gain": 0.0,
+      "val_2025_sigma_sm_ir_gain": 0.5451,
+      "val_2025_sigma_lg_ir_gain": 0.2426,
+      "shrunk_to_zero_small": true,
+      "shrunk_to_zero_large": true,
+      "mandate_factor_weights_tactical_small": {
+        "P02_CEP_FSM_03_SmartTopNIcebergAbsorb": 0.1385,
+        "P03_F2_QueueDepl_CloseAuc_Micro16": 0.202,
+        "P04_WB07_Distill_Kalman_Hawkes_DualState": 0.2018,
+        "P04_WB08_Distill_Full_SparseTop5_Skeleton": 0.2217,
+        "V10_P09_DualStream_HFSpr_Micro15_LOO": 0.1066,
+        "V10_P10_Atlas_Sparse_IMR_Survival": 0.1293,
+        "V10_P06_CSI500_W1_TriAlpha_07": 0.0,
+        "V10_P06_CSI500_W1_TriAlpha_10": 0.0,
+        "P02_CEP_FSM_21_CSI1000_MicroQueueSkewMomentum": 0.0,
+        "V10_P06_CSI1000_W1_TriAlpha_10": 0.0,
+        "P02_CEP_FSM_34_CSI1000_SmartCorrQueuePersist5d": 0.0,
+        "V10_P06_CSI1000_W2_TriAlpha_01": 0.0
+      },
+      "mandate_factor_weights_capacity_large": {
+        "P02_CEP_FSM_03_SmartTopNIcebergAbsorb": 0.1579,
+        "P03_F2_QueueDepl_CloseAuc_Micro16": 0.22,
+        "P04_WB07_Distill_Kalman_Hawkes_DualState": 0.1879,
+        "P04_WB08_Distill_Full_SparseTop5_Skeleton": 0.2109,
+        "V10_P09_DualStream_HFSpr_Micro15_LOO": 0.0993,
+        "V10_P10_Atlas_Sparse_IMR_Survival": 0.1241,
+        "V10_P06_CSI500_W1_TriAlpha_07": 0.0,
+        "V10_P06_CSI500_W1_TriAlpha_10": 0.0,
+        "P02_CEP_FSM_21_CSI1000_MicroQueueSkewMomentum": 0.0,
+        "V10_P06_CSI1000_W1_TriAlpha_10": 0.0,
+        "P02_CEP_FSM_34_CSI1000_SmartCorrQueuePersist5d": 0.0,
+        "V10_P06_CSI1000_W2_TriAlpha_01": 0.0
+      }
+    },
+    "CSI500_Proxy": {
+      "small_le_200m": 0.0374,
+      "large_ge_500m": 0.0,
+      "gamma_sigma_small": 0.0,
+      "gamma_sigma_large": 0.85,
+      "use_kappa_small": false,
+      "use_kappa_large": true,
+      "use_kappa_exec_calibrated": true,
+      "per_aum_preexec_params": {
+        "50M_RMB": [
+          0.0374,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "200M_RMB": [
+          0.0374,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "500M_RMB": [
+          0.0,
+          0.85,
+          0.75,
+          -0.429
+        ],
+        "1B_RMB": [
+          0.0,
+          0.85,
+          0.75,
+          -0.4654
+        ],
+        "2B_RMB": [
+          0.0,
+          0.85,
+          0.75,
+          -0.5018
+        ],
+        "5B_RMB": [
+          0.0,
+          0.85,
+          0.75,
+          -0.55
+        ]
+      },
+      "per_aum_exec_params": {
+        "50M_RMB": [
+          0.45,
+          2.0
+        ],
+        "200M_RMB": [
+          0.85,
+          3.5
+        ],
+        "500M_RMB": [
+          0.75,
+          4.5
+        ],
+        "1B_RMB": [
+          0.75,
+          4.5
+        ],
+        "2B_RMB": [
+          0.0,
+          0.0
+        ],
+        "5B_RMB": [
+          0.75,
+          4.5
+        ]
+      },
+      "val_2025_small_mean_ir_gain": 0.0655,
+      "val_2025_large_mean_ir_gain": 0.0,
+      "val_2025_sigma_sm_ir_gain": 0.0,
+      "val_2025_sigma_lg_ir_gain": 0.1188,
+      "shrunk_to_zero_small": false,
+      "shrunk_to_zero_large": true,
+      "mandate_factor_weights_tactical_small": {
+        "P02_CEP_FSM_03_SmartTopNIcebergAbsorb": 0.1144,
+        "P03_F2_QueueDepl_CloseAuc_Micro16": 0.1744,
+        "P04_WB07_Distill_Kalman_Hawkes_DualState": 0.1807,
+        "P04_WB08_Distill_Full_SparseTop5_Skeleton": 0.1988,
+        "V10_P09_DualStream_HFSpr_Micro15_LOO": 0.0885,
+        "V10_P10_Atlas_Sparse_IMR_Survival": 0.1112,
+        "V10_P06_CSI500_W1_TriAlpha_07": 0.0706,
+        "V10_P06_CSI500_W1_TriAlpha_10": 0.0613,
+        "P02_CEP_FSM_21_CSI1000_MicroQueueSkewMomentum": 0.0,
+        "V10_P06_CSI1000_W1_TriAlpha_10": 0.0,
+        "P02_CEP_FSM_34_CSI1000_SmartCorrQueuePersist5d": 0.0,
+        "V10_P06_CSI1000_W2_TriAlpha_01": 0.0
+      },
+      "mandate_factor_weights_capacity_large": {
+        "P02_CEP_FSM_03_SmartTopNIcebergAbsorb": 0.1447,
+        "P03_F2_QueueDepl_CloseAuc_Micro16": 0.2141,
+        "P04_WB07_Distill_Kalman_Hawkes_DualState": 0.1779,
+        "P04_WB08_Distill_Full_SparseTop5_Skeleton": 0.1996,
+        "V10_P09_DualStream_HFSpr_Micro15_LOO": 0.0912,
+        "V10_P10_Atlas_Sparse_IMR_Survival": 0.1155,
+        "V10_P06_CSI500_W1_TriAlpha_07": 0.0324,
+        "V10_P06_CSI500_W1_TriAlpha_10": 0.0246,
+        "P02_CEP_FSM_21_CSI1000_MicroQueueSkewMomentum": 0.0,
+        "V10_P06_CSI1000_W1_TriAlpha_10": 0.0,
+        "P02_CEP_FSM_34_CSI1000_SmartCorrQueuePersist5d": 0.0,
+        "V10_P06_CSI1000_W2_TriAlpha_01": 0.0
+      }
+    },
+    "CSI1000_Proxy": {
+      "small_le_200m": 0.0,
+      "large_ge_500m": 0.0,
+      "gamma_sigma_small": 0.75,
+      "gamma_sigma_large": 0.5,
+      "use_kappa_small": false,
+      "use_kappa_large": true,
+      "use_kappa_exec_calibrated": true,
+      "per_aum_preexec_params": {
+        "50M_RMB": [
+          0.0,
+          0.75,
+          0.0,
+          0.0
+        ],
+        "200M_RMB": [
+          0.0,
+          0.75,
+          0.0,
+          0.0
+        ],
+        "500M_RMB": [
+          0.0,
+          0.0,
+          -0.5,
+          -0.15
+        ],
+        "1B_RMB": [
+          0.0,
+          0.0,
+          -0.65,
+          0.0
+        ],
+        "2B_RMB": [
+          0.0,
+          0.0,
+          -0.5,
+          0.0
+        ],
+        "5B_RMB": [
+          0.0,
+          0.5,
+          -0.5,
+          0.0
+        ]
+      },
+      "per_aum_exec_params": {
+        "50M_RMB": [
+          0.0,
+          0.0
+        ],
+        "200M_RMB": [
+          0.45,
+          2.0
+        ],
+        "500M_RMB": [
+          0.0,
+          0.0
+        ],
+        "1B_RMB": [
+          0.0,
+          0.0
+        ],
+        "2B_RMB": [
+          0.0,
+          0.0
+        ],
+        "5B_RMB": [
+          0.0,
+          0.0
+        ]
+      },
+      "val_2025_small_mean_ir_gain": 0.0,
+      "val_2025_large_mean_ir_gain": 0.0,
+      "val_2025_sigma_sm_ir_gain": 0.0629,
+      "val_2025_sigma_lg_ir_gain": 0.0413,
+      "shrunk_to_zero_small": true,
+      "shrunk_to_zero_large": true,
+      "mandate_factor_weights_tactical_small": {
+        "P02_CEP_FSM_03_SmartTopNIcebergAbsorb": 0.0646,
+        "P03_F2_QueueDepl_CloseAuc_Micro16": 0.1653,
+        "P04_WB07_Distill_Kalman_Hawkes_DualState": 0.2535,
+        "P04_WB08_Distill_Full_SparseTop5_Skeleton": 0.2285,
+        "V10_P09_DualStream_HFSpr_Micro15_LOO": 0.058,
+        "V10_P10_Atlas_Sparse_IMR_Survival": 0.1525,
+        "V10_P06_CSI500_W1_TriAlpha_07": 0.0,
+        "V10_P06_CSI500_W1_TriAlpha_10": 0.0,
+        "P02_CEP_FSM_21_CSI1000_MicroQueueSkewMomentum": 0.0,
+        "V10_P06_CSI1000_W1_TriAlpha_10": 0.0001,
+        "P02_CEP_FSM_34_CSI1000_SmartCorrQueuePersist5d": 0.0171,
+        "V10_P06_CSI1000_W2_TriAlpha_01": 0.0605
+      },
+      "mandate_factor_weights_capacity_large": {
+        "P02_CEP_FSM_03_SmartTopNIcebergAbsorb": 0.0617,
+        "P03_F2_QueueDepl_CloseAuc_Micro16": 0.1622,
+        "P04_WB07_Distill_Kalman_Hawkes_DualState": 0.2502,
+        "P04_WB08_Distill_Full_SparseTop5_Skeleton": 0.2273,
+        "V10_P09_DualStream_HFSpr_Micro15_LOO": 0.0556,
+        "V10_P10_Atlas_Sparse_IMR_Survival": 0.1481,
+        "V10_P06_CSI500_W1_TriAlpha_07": 0.0,
+        "V10_P06_CSI500_W1_TriAlpha_10": 0.0,
+        "P02_CEP_FSM_21_CSI1000_MicroQueueSkewMomentum": 0.0,
+        "V10_P06_CSI1000_W1_TriAlpha_10": 0.0001,
+        "P02_CEP_FSM_34_CSI1000_SmartCorrQueuePersist5d": 0.0209,
+        "V10_P06_CSI1000_W2_TriAlpha_01": 0.0739
+      }
+    },
+    "STAR688_597": {
+      "small_le_200m": 0.0,
+      "large_ge_500m": 0.0,
+      "gamma_sigma_small": 0.0,
+      "gamma_sigma_large": 0.0,
+      "use_kappa_small": false,
+      "use_kappa_large": false,
+      "use_kappa_exec_calibrated": false,
+      "per_aum_preexec_params": {
+        "50M_RMB": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "200M_RMB": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "500M_RMB": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "1B_RMB": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "2B_RMB": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "5B_RMB": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "per_aum_exec_params": {
+        "50M_RMB": [
+          0.85,
+          3.5
+        ],
+        "200M_RMB": [
+          0.0,
+          0.0
+        ],
+        "500M_RMB": [
+          0.0,
+          0.0
+        ],
+        "1B_RMB": [
+          0.35,
+          2.5
+        ],
+        "2B_RMB": [
+          0.35,
+          2.5
+        ],
+        "5B_RMB": [
+          0.0,
+          0.0
+        ]
+      },
+      "val_2025_small_mean_ir_gain": 0.0,
+      "val_2025_large_mean_ir_gain": 0.0,
+      "val_2025_sigma_sm_ir_gain": 0.0,
+      "val_2025_sigma_lg_ir_gain": 0.0,
+      "shrunk_to_zero_small": true,
+      "shrunk_to_zero_large": true,
+      "mandate_factor_weights_tactical_small": {
+        "P02_CEP_FSM_03_SmartTopNIcebergAbsorb": 0.1385,
+        "P03_F2_QueueDepl_CloseAuc_Micro16": 0.202,
+        "P04_WB07_Distill_Kalman_Hawkes_DualState": 0.2018,
+        "P04_WB08_Distill_Full_SparseTop5_Skeleton": 0.2217,
+        "V10_P09_DualStream_HFSpr_Micro15_LOO": 0.1066,
+        "V10_P10_Atlas_Sparse_IMR_Survival": 0.1293,
+        "V10_P06_CSI500_W1_TriAlpha_07": 0.0,
+        "V10_P06_CSI500_W1_TriAlpha_10": 0.0,
+        "P02_CEP_FSM_21_CSI1000_MicroQueueSkewMomentum": 0.0,
+        "V10_P06_CSI1000_W1_TriAlpha_10": 0.0,
+        "P02_CEP_FSM_34_CSI1000_SmartCorrQueuePersist5d": 0.0,
+        "V10_P06_CSI1000_W2_TriAlpha_01": 0.0
+      },
+      "mandate_factor_weights_capacity_large": {
+        "P02_CEP_FSM_03_SmartTopNIcebergAbsorb": 0.1579,
+        "P03_F2_QueueDepl_CloseAuc_Micro16": 0.22,
+        "P04_WB07_Distill_Kalman_Hawkes_DualState": 0.1879,
+        "P04_WB08_Distill_Full_SparseTop5_Skeleton": 0.2109,
+        "V10_P09_DualStream_HFSpr_Micro15_LOO": 0.0993,
+        "V10_P10_Atlas_Sparse_IMR_Survival": 0.1241,
+        "V10_P06_CSI500_W1_TriAlpha_07": 0.0,
+        "V10_P06_CSI500_W1_TriAlpha_10": 0.0,
+        "P02_CEP_FSM_21_CSI1000_MicroQueueSkewMomentum": 0.0,
+        "V10_P06_CSI1000_W1_TriAlpha_10": 0.0,
+        "P02_CEP_FSM_34_CSI1000_SmartCorrQueuePersist5d": 0.0,
+        "V10_P06_CSI1000_W2_TriAlpha_01": 0.0
+      }
+    },
+    "AllShare_5184": {
+      "small_le_200m": 0.0406,
+      "large_ge_500m": 0.0062,
+      "gamma_sigma_small": 0.75,
+      "gamma_sigma_large": 0.0,
+      "use_kappa_small": true,
+      "use_kappa_large": false,
+      "use_kappa_exec_calibrated": true,
+      "per_aum_preexec_params": {
+        "50M_RMB": [
+          0.0406,
+          0.75,
+          1.0,
+          0.0
+        ],
+        "200M_RMB": [
+          0.0406,
+          0.75,
+          1.0,
+          0.0
+        ],
+        "500M_RMB": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "1B_RMB": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "2B_RMB": [
+          0.0246,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "5B_RMB": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "per_aum_exec_params": {
+        "50M_RMB": [
+          0.0,
+          0.0
+        ],
+        "200M_RMB": [
+          0.0,
+          0.0
+        ],
+        "500M_RMB": [
+          0.75,
+          4.5
+        ],
+        "1B_RMB": [
+          0.75,
+          4.5
+        ],
+        "2B_RMB": [
+          0.75,
+          4.5
+        ],
+        "5B_RMB": [
+          0.75,
+          4.5
+        ]
+      },
+      "val_2025_small_mean_ir_gain": 0.072,
+      "val_2025_large_mean_ir_gain": 0.0483,
+      "val_2025_sigma_sm_ir_gain": 0.1103,
+      "val_2025_sigma_lg_ir_gain": 0.0,
+      "shrunk_to_zero_small": false,
+      "shrunk_to_zero_large": false,
+      "mandate_factor_weights_tactical_small": {
+        "P02_CEP_FSM_03_SmartTopNIcebergAbsorb": 0.1385,
+        "P03_F2_QueueDepl_CloseAuc_Micro16": 0.202,
+        "P04_WB07_Distill_Kalman_Hawkes_DualState": 0.2018,
+        "P04_WB08_Distill_Full_SparseTop5_Skeleton": 0.2217,
+        "V10_P09_DualStream_HFSpr_Micro15_LOO": 0.1066,
+        "V10_P10_Atlas_Sparse_IMR_Survival": 0.1293,
+        "V10_P06_CSI500_W1_TriAlpha_07": 0.0,
+        "V10_P06_CSI500_W1_TriAlpha_10": 0.0,
+        "P02_CEP_FSM_21_CSI1000_MicroQueueSkewMomentum": 0.0,
+        "V10_P06_CSI1000_W1_TriAlpha_10": 0.0,
+        "P02_CEP_FSM_34_CSI1000_SmartCorrQueuePersist5d": 0.0,
+        "V10_P06_CSI1000_W2_TriAlpha_01": 0.0
+      },
+      "mandate_factor_weights_capacity_large": {
+        "P02_CEP_FSM_03_SmartTopNIcebergAbsorb": 0.1579,
+        "P03_F2_QueueDepl_CloseAuc_Micro16": 0.22,
+        "P04_WB07_Distill_Kalman_Hawkes_DualState": 0.1879,
+        "P04_WB08_Distill_Full_SparseTop5_Skeleton": 0.2109,
+        "V10_P09_DualStream_HFSpr_Micro15_LOO": 0.0993,
+        "V10_P10_Atlas_Sparse_IMR_Survival": 0.1241,
+        "V10_P06_CSI500_W1_TriAlpha_07": 0.0,
+        "V10_P06_CSI500_W1_TriAlpha_10": 0.0,
+        "P02_CEP_FSM_21_CSI1000_MicroQueueSkewMomentum": 0.0,
+        "V10_P06_CSI1000_W1_TriAlpha_10": 0.0,
+        "P02_CEP_FSM_34_CSI1000_SmartCorrQueuePersist5d": 0.0,
+        "V10_P06_CSI1000_W2_TriAlpha_01": 0.0
+      }
+    }
+  },
+  "audit_nonce": 0
+}
